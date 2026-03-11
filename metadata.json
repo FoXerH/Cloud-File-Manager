@@ -1,0 +1,5 @@
+{
+  "name": "Cloud File Manager",
+  "description": "A web-based file manager to manage local server files, with preview and editing capabilities.",
+  "requestFramePermissions": []
+}
